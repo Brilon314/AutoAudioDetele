@@ -1,0 +1,13 @@
+{
+  "name": "audio-download-server",
+  "version": "1.0.0",
+  "description": "Servidor simple para controlar descargas de audio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "multer": "^1.4.0"
+  }
+}
